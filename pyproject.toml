@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "interlab"
+version = "0.1.0"
+description = "Precision statistics and outlier tests for an inter-laboratory study of a measurement method (ISO 5725-2)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Bushra Mumtaz" }]
+keywords = ["food safety", "method validation", "inter-laboratory study", "ISO 5725", "reproducibility", "HorRat"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Chemistry",
+]
+
+[project.scripts]
+interlab = "interlab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

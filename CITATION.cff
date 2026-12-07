@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "interlab: repeatability, reproducibility and outlier tests for an inter-laboratory study"
+type: software
+authors:
+  - family-names: Mumtaz
+    given-names: Bushra
+    affiliation: "Institute of Food Science and Technology, Bangladesh Council of Scientific and Industrial Research"
+version: 0.1.0
+license: MIT
+keywords:
+  - food safety
+  - method validation
+  - inter-laboratory study
+  - ISO 5725
+  - reproducibility
+  - HorRat
